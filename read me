@@ -1,0 +1,1 @@
+ make a python program that can accept a PDF, EXCEL, or CSV file and extract info like repair orders that are 16 days or older and sort by advisor. i want it to take the comments and do aa brief status for each repair order.
